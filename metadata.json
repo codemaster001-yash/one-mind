@@ -1,0 +1,5 @@
+{
+  "name": "1Mind: Your Personal Knowledge AI",
+  "description": "A local-first, AI-powered 'second brain' that uses Retrieval-Augmented Generation (RAG) to answer questions based on your private documents. All data is stored and processed directly in your browser, ensuring maximum privacy.",
+  "requestFramePermissions": []
+}
